@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .box1 {
+      position: absolute;
+      top: 50px;
+      left: 50px;
+      width: 150px;
+      height: 150px;
+      background-color: lightblue;
+      z-index: 3; /* back side */
+    }
+    /* .box1 { ... }
+    - position: absolute; → Box fixed position la place aagum (relative to page).
+    - top: 50px; left: 50px; → Page la 50px top, 50px left la place pannum.
+    - width: 150px; height: 150px; → Box size set pannum.
+    - background-color: lightblue; → Box color light blue.
+    - z-index: 1; → Back side la irukkum.
+    */
+
+    .box2 {
+      position: absolute;
+      top: 100px;
+      left: 100px;
+      width: 150px;
+      height: 150px;
+      background-color: lightcoral;
+      z-index: 2; /* front side */
+    }
+        /* - Same properties, but top: 100px; left: 100px; → Slightly down & right.
+    - background-color: lightcoral; → Red shade.
+    - z-index: 5; → Blue box ku mela varum.
+    */
+
+    .box3 {
+      position: absolute;
+      top: 150px;
+      left: 150px;
+      width: 150px;
+      height: 150px;
+      background-color: lightgreen;
+      z-index:1; /* very front */
+    }
+    /* .box3 { ... }
+- Position: top: 150px; left: 150px; → Even more down & right.
+- background-color: lightgreen; → Green shade.
+- z-index: 3; → Ellathukum mela varum.
+ */
+  </style>
+</head>
+<body>
+  <div class="box1">Box 1</div>
+  <div class="box2">Box 2</div>
+  <div class="box3">Box 3</div>
+  <!-- - Blue box → back side.
+- Red box → blue ku mela.
+- Green box → ellathukum mela.
+ -->
+<!-- - Higher number → front.
+- Lower number → back.
+ -->
+</body>
+</html>
